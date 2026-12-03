@@ -15,7 +15,7 @@ subtitle: >
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: ""
   image_circular: false
 
 selected_papers: true
