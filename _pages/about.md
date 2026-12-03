@@ -44,13 +44,6 @@ I am primarily interested in the following research question:
 
 > **How can we build psychologically grounded, fine-grained, multimodal, efficient, continually evolving, self-correcting, and full-duplex conversational agents in which subtle cues keep earning their influence, to better understand and support human emotions and psychological well-being?**
 
-In particular, I am learning and exploring:
-
-- 🧠 **Psychology-informed modeling** of emotion and cognition in dialogue systems.
-- 🎭 **Fine-grained emotion perception**, including subtle, dynamic, and context-dependent affect.
-- 🔊🖼️ **Multimodal interaction**, combining language with visual, acoustic, and behavioral cues.
-- ⚡ **Efficiency-aware methods** for building deployable and scalable dialogue models.
-
 For a deeper dive into my current directions and methodology, read **[Research Interests]({% post_url 2026-10-24-socioaffective %})**.
 
 {% include experience.liquid %}
