@@ -34,12 +34,6 @@ latest_posts:
 
 I was born in November 2002 in [Lu’an, Anhui, China](https://en.wikipedia.org/wiki/Lu%27an). I am a PhD student at Hefei University of Technology (HFUT), advised by Prof. [Meng Wang](https://scholar.google.com/citations?user=rHagaaIAAAAJ&hl=en) ([汪萌](https://www.hfut.edu.cn/info/1154/13440.htm)). I am also fortunate to have been guided by Prof. [Yanbin Hao](https://scholar.google.com/citations?user=vhPSOkEAAAAJ&hl=zh-CN) ([郝艳宾](https://faculty.hfut.edu.cn/~6JV3e2/zh_CN/index.htm)) and to have collaborated with Prof. [Linfeng Zhang](https://scholar.google.com/citations?user=AK9VF30AAAAJ&hl=en&authuser=1) ([张林峰](https://baike.baidu.com/item/%E5%BC%A0%E6%9E%97%E5%B3%B0/65148190)).
 
-💡 I am broadly interested in understanding how AI systems can better model human psychological and emotional states, and how such understanding can be incorporated into practical and efficient interactive systems.
-
----
-
-##### 🎯 Research Focus
-
 I am primarily interested in the following research question:
 
 > **How can we build psychologically grounded, fine-grained, multimodal, efficient, continually evolving, self-correcting, and full-duplex conversational agents in which subtle cues keep earning their influence, to better understand and support human emotions and psychological well-being?**
