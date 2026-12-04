@@ -10,7 +10,7 @@ entries:
     order: 10
   - id: information-fusion
     name: Information Fusion
-    acronym: ""
+    acronym: INFFUS
     category: journal
     role: Reviewer
     period: ""
@@ -55,7 +55,7 @@ entries:
     order: 60
   - id: taffc
     name: IEEE Transactions on Affective Computing
-    acronym: TAFFC
+    acronym: IEEE TAFFC
     category: journal
     role: Reviewer
     period: ""
@@ -89,3 +89,12 @@ entries:
     url: ""
     visible: true
     order: 30
+  - id: service-52c58133-4090-46ad-b563-172f671a34e2
+    name: IEEE Transactions on Image Processing
+    acronym: IEEE TIP
+    category: journal
+    role: Reviewer
+    period: ""
+    url: ""
+    visible: true
+    order: 80
